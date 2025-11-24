@@ -1,0 +1,379 @@
+{
+  "next_id": 8,
+  "products": {
+    "7": {
+      "id": 7,
+      "name": "Mega Kangaskhan EX",
+      "description": "Kangaskhan em sua forma mega, é extremamente poderoso.",
+      "category": "Normal",
+      "tags": [
+        "kangaskhan",
+        "psychic",
+        "ex",
+        "full arte"
+      ],
+      "embedding": [
+        0.2,
+        0.1,
+        0.3
+      ],
+      "price": 54.90,
+      "type": "Normal",
+      "image": "megakangaskhanfullarte.png"
+    },
+      "8": {
+        "id": 8,
+        "name": "Pikachu Full Art",
+        "description": "A famosa carta Full Art do Pikachu com detalhes vibrantes, uma das mais queridas pelos colecionadores.",
+        "category": "Electric",
+        "tags": [
+          "pikachu",
+          "electric",
+          "full arte",
+          "shining"
+        ],
+        "embedding": [
+          0.1,
+          0.2,
+          0.4
+        ],
+        "price": 79.90,
+        "type": "Electric",
+        "image": "pikachufullart.png"
+      },
+      "9": {
+        "id": 9,
+        "name": "Mega Charizard EX",
+        "description": "Mega Charizard EX em sua forma poderosa, com o ataque Flame Burst em grande destaque.",
+        "category": "Fire",
+        "tags": [
+          "charizard",
+          "fire",
+          "mega",
+          "ex"
+        ],
+        "embedding": [
+          0.2,
+          0.3,
+          0.5
+        ],
+        "price": 149.90,
+        "type": "Fire",
+        "image": "megacharizardex.png"
+      },
+      "10": {
+        "id": 10,
+        "name": "Mewtwo EX",
+        "description": "Mewtwo EX, uma carta que representa a força do lendário Pokémon psíquico com ataques devastadores.",
+        "category": "Psychic",
+        "tags": [
+          "mewtwo",
+          "psychic",
+          "ex",
+          "full arte"
+        ],
+        "embedding": [
+          0.3,
+          0.2,
+          0.4
+        ],
+        "price": 129.90,
+        "type": "Psychic",
+        "image": "mewtwoex.png"
+      },
+      "11": {
+        "id": 11,
+        "name": "Shiny Rayquaza GX",
+        "description": "Rayquaza GX brilhante, com a sua arte reluzente e poderosos ataques que dominam o campo.",
+        "category": "Dragon",
+        "tags": [
+          "rayquaza",
+          "dragon",
+          "shiny",
+          "gx"
+        ],
+        "embedding": [
+          0.5,
+          0.3,
+          0.6
+        ],
+        "price": 199.90,
+        "type": "Dragon",
+        "image": "shinyrayquazagx.png"
+      },
+      "12": {
+        "id": 12,
+        "name": "Mega Gengar EX",
+        "description": "Mega Gengar EX em sua forma espectral, com ataques poderosos que fazem qualquer oponente tremer.",
+        "category": "Ghost",
+        "tags": [
+          "gengar",
+          "ghost",
+          "mega",
+          "ex"
+        ],
+        "embedding": [
+          0.3,
+          0.4,
+          0.7
+        ],
+        "price": 99.90,
+        "type": "Ghost",
+        "image": "megagengarex.png"
+      },
+      "13": {
+        "id": 13,
+        "name": "Lucario GX",
+        "description": "Lucario GX, com a sua poderosa energia aura e ataques rápidos e fortes.",
+        "category": "Fighting",
+        "tags": [
+          "lucario",
+          "fighting",
+          "gx",
+          "full arte"
+        ],
+        "embedding": [
+          0.4,
+          0.5,
+          0.6
+        ],
+        "price": 89.90,
+        "type": "Fighting",
+        "image": "lucariogx.png"
+      },
+      "14": {
+        "id": 14,
+        "name": "Mega Kangaskhan EX",
+        "description": "Kangaskhan em sua forma mega, é extremamente poderoso e com um ataque único.",
+        "category": "Normal",
+        "tags": [
+          "kangaskhan",
+          "normal",
+          "mega",
+          "ex"
+        ],
+        "embedding": [
+          0.2,
+          0.1,
+          0.3
+        ],
+        "price": 54.90,
+        "type": "Normal",
+        "image": "megakangaskhanex.png"
+      },
+      "15": {
+        "id": 15,
+        "name": "Shining Mew",
+        "description": "Mew na versão Shiny, rara e cobiçada pelos colecionadores, com uma arte muito detalhada.",
+        "category": "Psychic",
+        "tags": [
+          "mew",
+          "psychic",
+          "shiny",
+          "full arte"
+        ],
+        "embedding": [
+          0.6,
+          0.4,
+          0.8
+        ],
+        "price": 249.90,
+        "type": "Psychic",
+        "image": "shiningmew.png"
+      },
+      "16": {
+        "id": 16,
+        "name": "Reshiram EX",
+        "description": "Reshiram EX, uma carta poderosa com a lendária força do fogo e da chama eterna.",
+        "category": "Dragon",
+        "tags": [
+          "reshiram",
+          "fire",
+          "ex"
+        ],
+        "embedding": [
+          0.5,
+          0.6,
+          0.7
+        ],
+        "price": 79.90,
+        "type": "Fire",
+        "image": "reshiramex.png"
+      },
+      "17": {
+        "id": 17,
+        "name": "Ho-Oh GX",
+        "description": "Ho-Oh GX com sua arte brilhante e poderosa habilidade de reviver aliados no campo de batalha.",
+        "category": "Fire",
+        "tags": [
+          "ho-oh",
+          "fire",
+          "gx",
+          "shiny"
+        ],
+        "embedding": [
+          0.4,
+          0.5,
+          0.9
+        ],
+        "price": 189.90,
+        "type": "Fire",
+        "image": "hooohgx.png"
+      },
+      "18": {
+        "id": 18,
+        "name": "Shiny Greninja GX",
+        "description": "Greninja GX na versão Shiny, com habilidades únicas e uma arte vibrante e cheia de ação.",
+        "category": "Water",
+        "tags": [
+          "greninja",
+          "water",
+          "shiny",
+          "gx"
+        ],
+        "embedding": [
+          0.7,
+          0.5,
+          0.6
+        ],
+        "price": 119.90,
+        "type": "Water",
+        "image": "shinygreninjagx.png"
+      },
+      "19": {
+        "id": 19,
+        "name": "Dragonite EX",
+        "description": "Dragonite EX, uma carta poderosa com grande resistência e ataques dracônicos devastadores.",
+        "category": "Dragon",
+        "tags": [
+          "dragonite",
+          "dragon",
+          "ex",
+          "full arte"
+        ],
+        "embedding": [
+          0.6,
+          0.4,
+          0.8
+        ],
+        "price": 99.90,
+        "type": "Dragon",
+        "image": "dragoniteex.png"
+      }
+    },
+  "destaques": {
+    "1": {
+      "id": 1,
+      "name": "Charizard VMAX",
+      "description": "Uma carta rara e poderosa do tipo Fogo.",
+      "category": "Fire",
+      "tags": [
+        "charizard",
+        "fire",
+        "vmax"
+      ],
+      "embedding": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "price": 79.90,
+      "type": "Fire",
+      "image": "megacharizardrex.png"
+    },
+    "2": {
+      "id": 2,
+      "name": "Umbreon EX",
+      "description": "Uma carta noturna muito procurada pelo competitivo.",
+      "category": "Dark",
+      "tags": [
+        "umbreon",
+        "dark"
+      ],
+      "embedding": [
+        0.1,
+        0.3,
+        0.2
+      ],
+      "price": 89.90,
+      "type": "Dark",
+      "image": "umbreon.png"
+    },
+    "3": {
+      "id": 3,
+      "name": "Gengar EX",
+      "description": "Um Pokémon fantasma extremamente popular.",
+      "category": "Ghost",
+      "tags": [
+        "gengar",
+        "ghost",
+        "ex"
+      ],
+      "embedding": [
+        0.2,
+        0.1,
+        0.3
+      ],
+      "price": 59.90,
+      "type": "Ghost",
+      "image": "exgengar.png"
+    },
+    "4": {
+      "id": 4,
+      "name": "Mega Absol EX",
+      "description": "Um Absol mega-evoluído com ataque devastador.",
+      "category": "Dark",
+      "tags": [
+        "absol",
+        "dark",
+        "mega"
+      ],
+      "embedding": [
+        0.2,
+        0.3,
+        0.1
+      ],
+      "price": 62.90,
+      "type": "Dark",
+      "image": "megaabsolex.png"
+    },
+    "5": {
+      "id": 5,
+      "name": "Mega Lucario EX",
+      "description": "Lucario mega-evoluído focado em velocidade.",
+      "category": "Fighting",
+      "tags": [
+        "lucario",
+        "fighting",
+        "mega"
+      ],
+      "embedding": [
+        0.3,
+        0.1,
+        0.2
+      ],
+      "price": 69.90,
+      "type": "Fighting",
+      "image": "megalucarioex.png"
+    },
+    "6": {
+      "id": 6,
+      "name": "Mega Gardevoir EX",
+      "description": "Gardevoir em sua forma mega, elegante e poderosa.",
+      "category": "Psychic",
+      "tags": [
+        "gardevoir",
+        "psychic",
+        "mega"
+      ],
+      "embedding": [
+        0.3,
+        0.2,
+        0.1
+      ],
+      "price": 72.90,
+      "type": "Psychic",
+      "image": "megagadevoirex.png"
+    }
+  }
+}

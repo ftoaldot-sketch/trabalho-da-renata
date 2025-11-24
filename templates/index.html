@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GAME-Freak — TCG Pokémon</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="GAME-Freak logo">
+                <h1>GAME-Freak</h1>
+            </div>
+
+            <nav class="nav-links">
+                <a href="/">Início</a>
+                <a href="/cartas">Cartas</a>
+                <a class="active" href="/acessorios">Acessórios</a>
+            </nav>
+
+            <div style="display:flex;align-items:center;gap:12px">
+                <button id="theme-toggle" class="theme-toggle" aria-label="Alternar tema">🌓</button>
+                <!-- Ícone do carrinho -->
+                <div class="cart-icon" id="cartButton">🛒
+                    <span id="cart-count">0</span>
+                </div>
+
+                <!-- Sidebar do carrinho -->
+                <div id="cartSidebar" class="cart-sidebar">
+                    <div class="cart-header">
+                        <h3>Seu Carrinho</h3>
+                        <button id="closeCart" class="close-cart">✖</button>
+                    </div>
+
+                    <div id="cart-items" class="cart-items"></div>
+
+                    <div class="cart-footer">
+                        <button id="checkoutBtn" class="checkout-btn">Finalizar Compra</button>
+                    </div>
+                </div>
+
+                <!-- Fundo escuro quando o carrinho abre -->
+                <div id="overlay" class="overlay"></div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-card">
+            <div class="hero-content">
+                <h2>Descubra o Mundo das Cartas Pokémon</h2>
+                <p>Encontre cartas raras, monte decks competitivos e colecione suas favoritas.</p>
+                <div style="margin-top:18px">
+                    <a class="btn-explore" href="/cartas">Explorar Cartas</a>
+                    <a class="btn btn-outline" href="#featured" style="margin-left:12px">Ver em destaque</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="{{ url_for('static', filename='img/bg-pokeball.jpg') }}" alt="visual"
+                    style="max-width:320px;border-radius:10px">
+            </div>
+        </div>
+    </section>
+
+    <!-- DESTAQUES -->
+    <main>
+        <div class="section-wrap" id="featured">
+            <div class="section-title">
+                <h3>Cartas em Destaque</h3>
+                <div class="underline"></div>
+            </div>
+
+            <div class="products-grid">
+                {% for produto_id, produto in destaques.items() %}
+                <div class="product-card" data-id="{{ produto['id'] }}">
+                    <img src="{{ url_for('static', filename='img/cartas/destaques/' ~ produto['image']) }}"
+                        alt="{{ produto['name'] }}">
+                    <h2>{{ produto['name'] }}</h2>
+                    <p>{{ produto['description'] }}</p>
+                    <p>Preço: R$ {{ produto['price'] }}</p>
+
+                    <!-- Botões Adicionar ao Carrinho e Detalhes -->
+                    <div class="product-actions">
+                        <button class="btn add-to-cart">Adicionar</button>
+                        <a href="/destaques/{{ produto['id'] }}" class="btn btn-outline">Detalhes</a>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+
+            <!-- RECOMENDAÇÕES -->
+            <div class="section-wrap">
+                <div class="section-title">
+                    <h3>Recomendados para Você</h3>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="recommend-section">
+                    <p class="recommendation-text">{% if recommendations %}Recomendações geradas.{% else %}Analisando
+                        suas
+                        preferências...{% endif %}</p>
+
+                    <div class="grid">
+                        {% if recommendations %}
+                        {% for r in recommendations %}
+                        <article class="card">
+                            <div class="img-wrap">
+                                <img src="{{ url_for('static', filename='img/cartas/' ~ r.image) }}" alt="{{ r.name }}">
+                            </div>
+                            <div class="meta">
+                                <h4>{{ r.name }}</h4>
+                                <p>{{ r.description }}</p>
+                            </div>
+                            <div class="actions">
+                                <button class="btn btn-outline add-to-cart">Adicionar</button>
+                                <button class="btn btn-accent">Ver detalhes</button>
+                            </div>
+                        </article>
+                        {% endfor %}
+                        {% else %}
+                        <div class="loading center">Carregando recomendações...</div>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+
+            <!-- SOBRE O SISTEMA -->
+            <section class="section-wrap">
+                <div class="container">
+                    <h3 class="center">Sistema de Recomendação Inteligente</h3>
+                    <p class="center" style="max-width:880px;margin:12px auto 0;opacity:0.85">Nosso algoritmo combina
+                        embeddings de produtos e comportamento do usuário para sugerir cartas que combinam com seu
+                        estilo.
+                        Ele roda no backend e entrega recomendações rápidas para mostrar aqui.</p>
+                </div>
+            </section>
+    </main>
+    <div id="checkout-overlay" class="overlay"></div>
+
+    <div id="checkout-panel" class="checkout-panel">
+        <div class="checkout-head">
+            <h2>Finalizar Compra</h2>
+            <button id="close-checkout" class="close-btn">×</button>
+        </div>
+
+        <div id="checkout-items" class="checkout-items">
+            <!-- itens aparecem via JS -->
+        </div>
+
+        <div class="checkout-summary">
+            <p>Total: <strong id="checkout-total">R$ 0,00</strong></p>
+
+            <h3>Método de Pagamento</h3>
+            <select id="payment-method">
+                <option value="pix">PIX</option>
+                <option value="card">Cartão de Crédito</option>
+                <option value="boleto">Boleto</option>
+            </select>
+
+            <button id="confirm-order" class="btn btn-accent" style="width:100%;margin-top:12px;">
+                Confirmar Compra
+            </button>
+        </div>
+    </div>
+    <!-- CART SIDEBAR -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="cart-wrap" id="cart-sidebar">
+        <div class="cart-head">
+            <strong>Seu Carrinho</strong>
+            <button id="close-cart" aria-label="Fechar carrinho"
+                style="background:none;border:none;font-size:20px;cursor:pointer">×</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="loading">Seu carrinho está vazio.</div>
+        </div>
+        <div class="cart-footer">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px">Total <strong
+                    id="cart-total">R$ 0.00</strong></div>
+            <button class="btn btn-accent" style="width:100%">Finalizar Compra</button>
+        </div>
+    </aside>
+
+    <footer>
+        <p>GAME-Freak &copy; Projeto Escolar • Não afiliado à The Pokémon Company</p>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/theme-toggle.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/index.js') }}"></script>
+    
+</body>
+
+</html>

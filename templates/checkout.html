@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pagamento — GAME-Freak</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="checkout-page">
+
+    <h2 class="center">Finalizar Compra</h2>
+
+    <div class="checkout-container">
+
+        <section class="checkout-cart">
+            <h3>Resumo do Pedido</h3>
+            <div id="checkout-items"></div>
+            <h3>Total: <span id="checkout-total">R$ 0.00</span></h3>
+        </section>
+
+        <section class="checkout-form">
+            <h3>Informações do Pagamento (Fake)</h3>
+
+            <label>Nome completo</label>
+            <input type="text" id="nome">
+
+            <label>CPF</label>
+            <input type="text" id="cpf">
+
+            <label>Endereço</label>
+            <input type="text" id="end">
+
+            <button id="finalizar" class="btn btn-accent" style="width:100%">Confirmar Compra</button>
+        </section>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='js/checkout.js') }}"></script>
+</body>
+
+</html>

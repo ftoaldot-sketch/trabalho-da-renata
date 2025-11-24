@@ -1,0 +1,32 @@
+[
+    {
+        "id": 2001,
+        "name": "Sleeves Pokémon — Proteção Premium",
+        "price": "39.90",
+        "image": "sleeves.jpg"
+    },
+    {
+        "id": 2002,
+        "name": "Deck Box Pikachu",
+        "price": "49.90",
+        "image": "deckbox.jpg"
+    },
+    {
+        "id": 2003,
+        "name": "Playmat Oficial Pokémon",
+        "price": "119.90",
+        "image": "playmat.jpg"
+    },
+    {
+        "id": 2004,
+        "name": "Expositor Acrílico",
+        "price": "89.90",
+        "image": "expositor.jpg"
+    },
+    {
+        "id": 2005,
+        "name": "Binder Oficial — 360 Cartas",
+        "price": "129.90",
+        "image": "binder.jpg"
+    }
+]
